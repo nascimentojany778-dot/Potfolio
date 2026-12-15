@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jany Beatriz — Portfólio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="pagina pagina-ativa" id="pagina-inicial">
+        <div class="conteudo-central">
+            <div class="foto-perfil"></div>
+            <h1>Jany Beatriz de Jesus Nascimento</h1>
+            <p>Uma mente brilhante que transforma ideias em impacto</p>
+            
+            <div class="botoes">
+                <button onclick="mostrarPagina('sobre')">Sobre mim</button>
+                <button onclick="mostrarPagina('projetos')">Veja meus projetos</button>
+                <button onclick="mostrarPagina('certificados')">Acesse meus certificados</button>
+            </div>
+            
+            <div class="redes-sociais">
+                <a href="https://github.com/SEU-USUARIO" target="_blank">🐙</a>
+                <a href="https://linkedin.com/in/seu-perfil-aqui" target="_blank">💼</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagina" id="pagina-sobre">
+        <button class="btn-voltar" onclick="mostrarPagina('inicial')">← Voltar ao início</button>
+        <div class="conteudo-central">
+            <h2>Sobre mim</h2>
+            <div class="foto-perfil"></div>
+            <h3>Jany Beatriz de Jesus Nascimento</h3>
+            <p class="subtitulo">Desenvolvedora Front-end no Programa Trilhas</p>
+            
+            <div class="texto-sobre">
+                <p>Sou uma mente criativa e curiosa, apaixonada por descobrir novas possibilidades e explorar caminhos diferentes. Aprecio profundamente a natureza, que me inspira em minha forma de pensar e criar.</p>
+                <p>No universo do front-end, encontro minha voz para construir e transformar ideias em experiências digitais envolventes e autênticas.</p>
+                <p>Faço parte do Programa Trilhas como desenvolvedora front-end. Neste portfólio, compartilho meus projetos e certificados. Conheça um pouco do meu trabalho!</p>
+            </div>
+            
+            <div class="redes-sociais">
+                <a href="https://github.com/SEU-USUARIO" target="_blank">🐙</a>
+                <a href="https://linkedin.com/in/seu-perfil-aqui" target="_blank">💼</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagina" id="pagina-projetos">
+        <button class="btn-voltar" onclick="mostrarPagina('inicial')">← Voltar ao início</button>
+        <div class="conteudo-central">
+            <h2>Meus Projetos</h2>
+            
+            <div class="grade-projetos">
+                <div class="cartao-projeto">
+                    <h3>📝 Desafio 2 — Formulário de Inscrição</h3>
+                    <p>Página de cadastro completa com campos de dados pessoais, design moderno e responsivo.</p>
+                    <span class="tecnologias">HTML • CSS</span>
+                    <a href="https://github.com/SEU-USUARIO/desafio-2-formulario" target="_blank" class="link-projeto">Ver Projeto →</a>
+                </div>
+                <div class="cartao-projeto">
+                    <h3>💜 Este Portfólio</h3>
+                    <p>Meu espaço de apresentação profissional com design no Figma e desenvolvimento em HTML e CSS.</p>
+                    <span class="tecnologias">HTML • CSS • Figma</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagina" id="pagina-certificados">
+        <button class="btn-voltar" onclick="mostrarPagina('inicial')">← Voltar ao início</button>
+        <div class="conteudo-central">
+            <h2>Meus Certificados</h2>
+            <div class="lista-certificados">
+                <div class="certificado">
+                    <h3>✅ Programa Trilhas — Front-end</h3>
+                    <p>Fundamentos de desenvolvimento web, HTML, CSS e lógica de programação.</p>
+                </div>
+                <div class="certificado">
+                    <h3>✅ Formulários Web com HTML e CSS</h3>
+                    <p>Criação de interfaces funcionais e responsivas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mostrarPagina(nome) {
+            document.querySelectorAll('.pagina').forEach(p => p.classList.remove('pagina-ativa'));
+            const mapa = {
+                'inicial': 'pagina-inicial',
+                'sobre': 'pagina-sobre',
+                'projetos': 'pagina-projetos',
+                'certificados': 'pagina-certificados'
+            };
+            document.getElementById(mapa[nome]).classList.add('pagina-ativa');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
