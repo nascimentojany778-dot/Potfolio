@@ -27,7 +27,7 @@ Este portfólio foi projetado no Figma e desenvolvido durante o **Programa Trilh
 
 ### 🚀 Acesso ao Projeto
 
-👉 **[Clique aqui para acessar meu portfólio](https://SEU-USUARIO.github.io/portfolio/)**
+👉 **[Clique aqui para acessar meu portfólio](COLOQUE_AQUI_O_LINK_DE_PUBLICAÇÃO)**
 
 ### 📦 Executar localmente
 
@@ -36,3 +36,4 @@ Este portfólio foi projetado no Figma e desenvolvido durante o **Programa Trilh
 git clone https://github.com/SEU-USUARIO/portfolio.git
 
 # Abra o arquivo index.html no navegador
+
