@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio — Jany Beatriz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <h1 class="logo">Jany Beatriz</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal -->
+    <section class="inicio">
+        <div class="container inicio-conteudo">
+            <div class="inicio-texto">
+                <h2>Olá! Eu sou Jany Beatriz 👋</h2>
+                <p>Sou estudante de desenvolvimento web pelo Programa Trilhas, apaixonada por criar interfaces bonitas e funcionais!</p>
+                <a href="#projetos" class="botao">Ver Meus Trabalhos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="titulo-secao">Sobre Mim</h2>
+            <p>Estou construindo minha base em desenvolvimento Front-end, aprendendo HTML, CSS, JavaScript e muito mais! Gosto de transformar ideias em páginas na internet.</p>
+            
+            <h3>💻 Tecnologias</h3>
+            <ul class="tecnologias">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git & GitHub</li>
+                <li>Figma</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2 class="titulo-secao">Meus Projetos</h2>
+            
+            <div class="grade-projetos">
+                <div class="projeto-card">
+                    <h3>✨ Desafio 2</h3>
+                    <p>Meu primeiro projeto com HTML e CSS desenvolvido durante o Programa Trilhas!</p>
+                    <span class="tag">HTML + CSS</span>
+                </div>
+
+                <div class="projeto-card">
+                    <h3>🎨 Portfólio</h3>
+                    <p>Este próprio espaço onde apresento meus trabalhos e habilidades!</p>
+                    <span class="tag">HTML + CSS + Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="titulo-secao">Contato</h2>
+            <p>Quer entrar em contato? Me encontre nas redes abaixo!</p>
+            <div class="links-contato">
+                <a href="https://www.figma.com/design/PhZHZUbhFHXmHEFbtqRvuC/Portfolio---Front-end--c%C3%B3pia-?node-id=6602-61&t=NUlhjjYAnPjrplPf-1" target="_blank">🎨 Ver meu design no Figma</a>
+                <a href="https://github.com" target="_blank">🐙 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jany Beatriz — Todos os direitos reservados 💛</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulo-secao {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #222222;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    color: #222222;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #7B61FF;
+}
+
+/* ========================================
+   SEÇÃO INICIAL
+======================================== */
+.inicio {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #7B61FF 0%, #9B85FF 100%);
+    color: white;
+    text-align: center;
+}
+
+.inicio-conteudo {
+    max-width: 700px;
+}
+
+.inicio h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #ffffff;
+    color: #7B61FF;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+}
+
+/* ========================================
+   SOBRE MIM
+======================================== */
+.sobre {
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.sobre p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.sobre h3 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #444444;
+}
+
+.tecnologias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+.tecnologias li {
+    background-color: #f0edff;
+    color: #7B61FF;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* ========================================
+   PROJETOS
+======================================== */
+.projetos {
+    padding: 70px 0;
+    background-color: #f4f4f4;
+}
+
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.projeto-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+}
+
+.projeto-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #222222;
+}
+
+.projeto-card p {
+    font-size: 16px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e8e8e8;
+    color: #444444;
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 15px;
+}
+
+/* ========================================
+   CONTATO
+======================================== */
+.contato {
+    padding: 70px 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.contato p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555555;
+}
+
+.links-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.links-contato a {
+    padding: 12px 25px;
+    background-color: #7B61FF;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.links-contato a:hover {
+    background-color: #644cdb;
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+footer {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 15px;
+}
+
+/* ========================================
+   RESPONSIVIDADE (CELULAR)
+======================================== */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .inicio h2 {
+        font-size: 28px;
+    }
+}
